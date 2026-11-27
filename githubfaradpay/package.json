@@ -1,0 +1,23 @@
+{
+  "name": "faradpay-sdk",
+  "version": "1.0.0",
+  "description": "Official SDK for FaradPay - The Low-Fee EVM Crypto Payment Gateway",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test-integration.js"
+  },
+  "keywords": [
+    "crypto",
+    "payments",
+    "evm",
+    "bsc",
+    "polygon",
+    "faradpay",
+    "gateway"
+  ],
+  "author": "FaradPay Team",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.0"
+  }
+}
